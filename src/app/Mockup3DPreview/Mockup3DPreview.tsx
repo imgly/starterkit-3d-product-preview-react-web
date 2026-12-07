@@ -134,7 +134,7 @@ export function Mockup3DPreview({
 
       {/* 3D Model Viewer */}
       <model-viewer
-        ref={modelViewerRef as React.RefObject<HTMLElement>}
+        ref={modelViewerRef}
         src={modelUrl}
         camera-controls
         camera-orbit={cameraOrbit}
