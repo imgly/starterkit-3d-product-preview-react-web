@@ -111,6 +111,7 @@ export async function renderMockup(
 
       blocks.forEach((block) => {
         const fill = cachedEngine!.block.getFill(block);
+        if (fill == null) return;
         // A slot cleared by an earlier render still has its fill switched off.
         cachedEngine!.block.setFillEnabled(block, true);
         cachedEngine!.block.setString(fill, 'fill/image/imageFileURI', url);

@@ -58,9 +58,9 @@ export function useMockupRenderer({
   const isRenderingRef = useRef(false);
   const pendingRenderRef = useRef(false);
   const productKeyRef = useRef('');
-  const sceneStringRef = useRef<string | undefined>();
+  const sceneStringRef = useRef<string | undefined>(undefined);
   const blobUrlsRef = useRef<string[]>([]);
-  const debounceRef = useRef<ReturnType<typeof setTimeout>>();
+  const debounceRef = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   // Keep ref in sync with state
   sceneStringRef.current = mockupSceneString;

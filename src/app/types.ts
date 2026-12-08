@@ -21,21 +21,3 @@ export interface ModelViewerElement extends HTMLElement {
   src: string;
   jumpCameraToGoal?: () => void;
 }
-
-// Extend JSX.IntrinsicElements for model-viewer web component
-declare global {
-  // eslint-disable-next-line @typescript-eslint/no-namespace
-  namespace JSX {
-    interface IntrinsicElements {
-      'model-viewer': React.DetailedHTMLProps<
-        React.HTMLAttributes<HTMLElement> & {
-          src?: string;
-          'camera-controls'?: boolean;
-          'camera-orbit'?: string;
-          'shadow-intensity'?: string;
-        },
-        HTMLElement
-      >;
-    }
-  }
-}
